@@ -19,3 +19,89 @@ Docker maakt je leven als developer gewoon een pak gemakkelijker.
 ## 
 ## 
 ## Historische content en huidige toepassingen van Docker
+
+### Hoe is Docker ontstaan?
+Vroeger werd er vaak gebruik gemaakt van Virtuele Machines (VM's) om apps in aparte omgevingen te runnen. Dat werkte wel, maar het was vaak zwaar om op te starten, traag en namen heel veel geheugen in beslag. Daarvoor had je dus heel krachtige servers nodig.
+
+In 2013 werd Docker gelanceerd. Het werd geintroduceerd als een lichter alternatief. Het idee was om iets te maken dat wel een aparte omgeving bood, maar zonder al die extra opslag en zware virtuele machine. Zo kwamen ze met containers: een soort van mini omgeving dat niet veel middelen gebruikt en een kleine opslag nodig heeft.
+
+
+### Waar wordt Docker vandaag de dag voor gebruikt?
+Docker wordt in de IT wereld vandaag de dag bijna overal gebruikt:
+
+1. Webontwikkeling: je kan je back-end, front-end en database elk apart runnen in een aparte container.
+2. Het testen: bij het testen van je app draait die in exact dezelfde omgeving als iedereen, dus je zal minder verrast worden door fouten.
+3. CI/CD: Docker heeft een grote rol bij automatische build en deploy cases.
+4. Cloud: Grotere apps worden opgesplitst in verschillende containers.
+
+### Fun fact
+Zelf grote bedrijven als: Google, Spotify en Netflix maken allemaal gebruik van Docker.
+
+## Instalatie gids
+
+
+## Basis Commando's
+
+
+## Dockerfile
+### Wat is een Dockerfile
+Een Dockerfile is gewoon een tekstbestand waarin je stap voor stap schrijft hoe een Docker container moet worden opgebouwd.
+Je kan het een beetje vergelijken met een reccept voor je App: je zet erin welk besturingssysteem je nodig hebt, welke bestanden het moet kopieren, welke commando's het moet uitvoeren en  welke container Docker moet opstarten.
+
+### Voorbeeldje van Dockerfile
+1. FROM node:18  
+2. COPY . /app  
+3. WORKDIR /app  
+4. RUN npm install  
+5. CMD ["npm", "start"]
+
+1. We gebruiken Node.js.
+2. We kopieren de code naar de container.
+3. We zetten de werkmap in /app.
+4. We installeren de packages.
+5. We starten de app.
+
+### Kort besluit
+Een dockerfile legt eigenlijk vast hoe je container gebouwd moet worden, zodat je telkens eenzelfde omgeving hebt om je app in te runnen.
+
+
+## Docker Compose
+
+### Wat is een Docker Compose file en waarvoor wordt het gebruikt?
+Docker Compose is een tool waarmee je meerdere containers tegelijk kunt starten/gebruiken en beheren, met 1 enkel bestand. In plaats van 1 voor 1 containers te moeten starten via de terminal, kan je met Docker Compose al de containers in 1 keer starten.
+
+### Waarom gerbuiken we Docker Compose?
+Wanneer je een website zou maken met een fron-end, back-end en een database zou je 3 verschillende containers nodig hebben. Deze zou je allemaal handmatig moeten starten via de terminal, maar dit kan al snel lastig worden en kan ook zorgen voor fouten. Docker Compose neemt deze zorgen allemaal weg!
+
+### Hoe werkt Docker Compose?
+Je maakt een DOcker Compose bestand aan. In dit bestand beschrijf je welke containers je wilt gebruiken, welke images deze nodig hebben, welke poorten je opent, enzovoort. 
+
+#### Voorbeeldje van een Docker Compose file
+version: '3.8'
+
+1. services:
+2.  backend:
+     build: ./backend
+    ports:
+      - "3000:3000"
+3.   depends_on:
+      - database
+
+4. database:
+    image: mongo
+    ports:
+      - "27017:27017"
+5.   volumes:
+      - db-data:/data/db
+
+
+1. Services: hier worden de containers gedefinieert.
+2. Backend: de map ./backend bevat een Dockerfile. Deze wordt gebruikt door Docker Compose om de backend container te maken.
+3. Depends_on: zorgt ervoor dat de backend pas start wanneer de database klaar is.
+4. Database: we gebruiken de MongoDB image.
+5. Volumes: Hier bewaar je de data van MongoDB, zodat deze niet verloren gaat.
+
+
+### Kort besluit
+Docker Compose is 1 bestand dat meerdere containers tegelijkertijd start. Het is handig voor projecten met een front-end, back-end, database. Het kan je heel wat tijd en fouten besparen en het is super populair voor development en testing.
+
