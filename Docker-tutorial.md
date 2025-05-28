@@ -90,9 +90,14 @@ controleer of je docker correct hebt geinstalleerd of kijk of je up to date bent
 ### 2. docker pull
 download een image van docker (de app store van docker)
 
-bv. docker pull ubuntu
 
-Haalt de officiele ubuntu image op.
+bv. docker pull drupal
+
+
+<img width="562" alt="Screenshot 2025-05-28 at 16 40 00" src="https://github.com/user-attachments/assets/d307f492-4bf8-4de7-adb8-c587d5150a1c" />
+
+
+Haalt de officiele drupal image op.
 
 ### 3. docker run "docker file naam"
 start je container
