@@ -99,39 +99,59 @@ bv. docker pull drupal
 
 Haalt de officiele drupal image op.
 
-### 3. docker run "docker file naam"
+### 3. docker run "docker file id"
 start je container
 
 ### 4. docker ps
 
-docker ps -a
+docker ps
+
+<img width="568" alt="Screenshot 2025-05-28 at 16 53 30" src="https://github.com/user-attachments/assets/91b2f2c4-aab3-4a2b-8719-c222cf1fe6d5" />
+
+
 toont alle containers die draaien
+
+(door -a toe te voegen zie je alle containers)
 
 ### 5. docker stop
 
 docker stop "dockerfile naam of ID"
+
+<img width="562" alt="Screenshot 2025-05-28 at 16 56 46" src="https://github.com/user-attachments/assets/92fc0e4d-ae48-44c3-8611-ee5e205cb53b" />
+
+
 stopt de container
 
 ### 6. docker rm
 
 docker rm "container naam"
+
+<img width="479" alt="Screenshot 2025-05-28 at 17 12 51" src="https://github.com/user-attachments/assets/0864d725-9ad4-4dde-9944-5dc4b02bc7fc" />
+
 verwijdert de container
 
 ### 7. docker images
+
+<img width="525" alt="Screenshot 2025-05-28 at 17 07 30" src="https://github.com/user-attachments/assets/d2d694ac-3abb-4413-89f7-a7f7a02ec35d" />
 
 toont alle images
 
 ### 8. docker rmi
 
-docker rmi ubuntu
-verwijdert de ubuntu image
+docker rmi hello-world
+
+<img width="565" alt="Screenshot 2025-05-28 at 17 18 45" src="https://github.com/user-attachments/assets/06fb612e-6fde-4057-a9a3-15eaf57fcdc9" />
+
+verwijdert de hello-world image
 
 ### 9. docker built
 
-docker built -t mijn app
+docker built -t (naam) .
+
+<img width="567" alt="Screenshot 2025-05-28 at 17 21 27" src="https://github.com/user-attachments/assets/f058666b-313a-45f6-a945-04c0ff973276" />
 
 -t zorgt ervoor dat je het een naam kan geven (tag)
-
+. geeft het pad van de build
 
 
 
