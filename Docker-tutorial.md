@@ -55,6 +55,8 @@ Je kan het een beetje vergelijken met een reccept voor je App: je zet erin welk 
 4. RUN npm install  
 5. CMD ["npm", "start"]
 
+uitleg:
+
 1. We gebruiken Node.js.
 2. We kopieren de code naar de container.
 3. We zetten de werkmap in /app.
@@ -94,6 +96,7 @@ version: '3.8'
 5.   volumes:
       - db-data:/data/db
 
+uitleg:
 
 1. Services: hier worden de containers gedefinieert.
 2. Backend: de map ./backend bevat een Dockerfile. Deze wordt gebruikt door Docker Compose om de backend container te maken.
