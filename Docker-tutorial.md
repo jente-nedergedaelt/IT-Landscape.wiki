@@ -15,3 +15,7 @@ Stel je voor dat je zelf een app hebt gemaakt dat goed werkt op je eigen laptop,
 
 ## Heel kort gezegd
 Docker maakt je leven als developer gewoon een pak gemakkelijker.
+
+## 
+## 
+## Historische content en huidige toepassingen van Docker
