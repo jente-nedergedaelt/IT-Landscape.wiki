@@ -81,47 +81,47 @@ Je kan nu beginnen aan het bouwen van containers!
 
 ## 6. Basis Commando's
 
-### docker --version
+### 1. docker --version
 controleer of je docker correct hebt geinstalleerd of kijk of je up to date bent.
 
 <img width="565" alt="Screenshot 2025-05-28 at 12 13 34" src="https://github.com/user-attachments/assets/b244d83e-991c-4417-97d0-a1ff8c7d86d3" />
 
 
-### docker pull
+### 2. docker pull
 download een image van docker (de app store van docker)
 
 bv. docker pull ubuntu
 
 Haalt de officiele ubuntu image op.
 
-### docker run "docker file naam"
+### 3. docker run "docker file naam"
 start je container
 
-### docker ps
+### 4. docker ps
 
 docker ps -a
 toont alle containers die draaien
 
-### docker stop
+### 5. docker stop
 
 docker stop "dockerfile naam of ID"
 stopt de container
 
-### docker rm
+### 6. docker rm
 
 docker rm "container naam"
 verwijdert de container
 
-### docker images
+### 7. docker images
 
 toont alle images
 
-### docker rmi
+### 8. docker rmi
 
 docker rmi ubuntu
 verwijdert de ubuntu image
 
-### docker built
+### 9. docker built
 
 docker built -t mijn app
 
