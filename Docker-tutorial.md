@@ -1,32 +1,32 @@
-## Wat is Docker?
+##1. Wat is Docker?
 Docker wordt gebruikt om programma's of applicaties te verpakken, zodat je ze overal op dezelfde manier kunt runnen. Onze leerkracht vergeleek het een beetje met een soort doos waar je alles kan inzetten wat een app nodig heeft. 
 
-### klein voorbeeld:
+###1.2 klein voorbeeld:
 Stel je voor dat je zelf een app hebt gemaakt dat goed werkt op je eigen laptop, maar op een andere computer loopt alles fout door de verschillende instellingen en verschillende versies van de software die je hebt gebruikt. Docker lost dit probleem op door alles wat je app nodig heeft in 1 file (doos) te steken. Een soort "container", die op elk systeem en elke computer/lapotp werkt.
 
 
 
-## Waarom gebruiken we Docker?
+##2. Waarom gebruiken we Docker?
 1. Geen gezeur van "bij mij werkt het wel": alles werkt op dezelfde manier, overal.
 2. Het is makkelijk om te testen: je kan snel iets uittesten of naar productie brengen.
 3. Je kan het makkelijk opnieuw opstarten: Containers starten snel op en kunnen makkelijk verwijdert worden.
 
 
 
-## Heel kort gezegd
+##3. Heel kort gezegd
 Docker maakt je leven als developer gewoon een pak gemakkelijker.
 
 ## 
 ## 
-## Historische content en huidige toepassingen van Docker
+##4. Historische content en huidige toepassingen van Docker
 
-### Hoe is Docker ontstaan?
+###4.2 Hoe is Docker ontstaan?
 Vroeger werd er vaak gebruik gemaakt van Virtuele Machines (VM's) om apps in aparte omgevingen te runnen. Dat werkte wel, maar het was vaak zwaar om op te starten, traag en namen heel veel geheugen in beslag. Daarvoor had je dus heel krachtige servers nodig.
 
 In 2013 werd Docker gelanceerd. Het werd geintroduceerd als een lichter alternatief. Het idee was om iets te maken dat wel een aparte omgeving bood, maar zonder al die extra opslag en zware virtuele machine. Zo kwamen ze met containers: een soort van mini omgeving dat niet veel middelen gebruikt en een kleine opslag nodig heeft.
 
 
-### Waar wordt Docker vandaag de dag voor gebruikt?
+###4.3 Waar wordt Docker vandaag de dag voor gebruikt?
 Docker wordt in de IT wereld vandaag de dag bijna overal gebruikt:
 
 1. Webontwikkeling: je kan je back-end, front-end en database elk apart runnen in een aparte container.
@@ -34,21 +34,21 @@ Docker wordt in de IT wereld vandaag de dag bijna overal gebruikt:
 3. CI/CD: Docker heeft een grote rol bij automatische build en deploy cases.
 4. Cloud: Grotere apps worden opgesplitst in verschillende containers.
 
-### Fun fact
+###4.4 Fun fact
 Zelf grote bedrijven als: Google, Spotify en Netflix maken allemaal gebruik van Docker.
 
-## Instalatie gids
+##5. Instalatie gids
 
 
-## Basis Commando's
+##5. Basis Commando's
 
 
-## Dockerfile
+##7. Dockerfile
 ### Wat is een Dockerfile
 Een Dockerfile is gewoon een tekstbestand waarin je stap voor stap schrijft hoe een Docker container moet worden opgebouwd.
 Je kan het een beetje vergelijken met een reccept voor je App: je zet erin welk besturingssysteem je nodig hebt, welke bestanden het moet kopieren, welke commando's het moet uitvoeren en  welke container Docker moet opstarten.
 
-### Voorbeeldje van Dockerfile
+###7.1 Voorbeeldje van Dockerfile
 1. FROM node:18  
 2. COPY . /app  
 3. WORKDIR /app  
@@ -63,22 +63,22 @@ uitleg:
 4. We installeren de packages.
 5. We starten de app.
 
-### Kort besluit
+##8. Kort besluit
 Een dockerfile legt eigenlijk vast hoe je container gebouwd moet worden, zodat je telkens eenzelfde omgeving hebt om je app in te runnen.
 
 
-## Docker Compose
+##9. Docker Compose
 
-### Wat is een Docker Compose file en waarvoor wordt het gebruikt?
+###9.1 Wat is een Docker Compose file en waarvoor wordt het gebruikt?
 Docker Compose is een tool waarmee je meerdere containers tegelijk kunt starten/gebruiken en beheren, met 1 enkel bestand. In plaats van 1 voor 1 containers te moeten starten via de terminal, kan je met Docker Compose al de containers in 1 keer starten.
 
-### Waarom gerbuiken we Docker Compose?
+###9.2 Waarom gerbuiken we Docker Compose?
 Wanneer je een website zou maken met een fron-end, back-end en een database zou je 3 verschillende containers nodig hebben. Deze zou je allemaal handmatig moeten starten via de terminal, maar dit kan al snel lastig worden en kan ook zorgen voor fouten. Docker Compose neemt deze zorgen allemaal weg!
 
-### Hoe werkt Docker Compose?
+###9.3 Hoe werkt Docker Compose?
 Je maakt een DOcker Compose bestand aan. In dit bestand beschrijf je welke containers je wilt gebruiken, welke images deze nodig hebben, welke poorten je opent, enzovoort. 
 
-#### Voorbeeldje van een Docker Compose file
+###9.4 Voorbeeldje van een Docker Compose file
 version: '3.8'
 
 1. services:
@@ -105,6 +105,6 @@ uitleg:
 5. Volumes: Hier bewaar je de data van MongoDB, zodat deze niet verloren gaat.
 
 
-### Kort besluit
+##10. Kort besluit
 Docker Compose is 1 bestand dat meerdere containers tegelijkertijd start. Het is handig voor projecten met een front-end, back-end, database. Het kan je heel wat tijd en fouten besparen en het is super populair voor development en testing.
 
