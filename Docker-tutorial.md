@@ -13,7 +13,7 @@ Stel je voor dat je zelf een app hebt gemaakt dat goed werkt op je eigen laptop,
 
 
 
-## 3. Heel kort gezegd
+### 3. Heel kort gezegd
 Docker maakt je leven als developer gewoon een pak gemakkelijker.
 
 ## 
@@ -37,7 +37,7 @@ Docker wordt in de IT wereld vandaag de dag bijna overal gebruikt:
 ### 4.4 Fun fact
 Zelf grote bedrijven als: Google, Spotify en Netflix maken allemaal gebruik van Docker.
 
-## 5. Instalatie gids Macbook M2
+## 5. Instalatie gids Macbook Sillicon
 ### Stap 1. Ga naar de officiele Docker website
 
 surf naar: https://www.docker.com/products/docker-desktop/
@@ -51,15 +51,83 @@ Klik op de knop "Download for mac - Apple Silicon"
 
 2.1 Dubbelklik op het bestand dat je net hebt gedownload. (Docker.dmg)
 
+ 
 <img width="316" alt="Screenshot 2025-05-28 at 11 59 15" src="https://github.com/user-attachments/assets/3543bb63-2713-497c-bca9-ce11c0a06ff3" />
 
 
 2.2 Sleep Docker in de Applicatie folder
 
+ 
 <img width="717" alt="Screenshot 2025-05-28 at 12 01 19" src="https://github.com/user-attachments/assets/6f4cb117-d725-45b9-bbe9-5d994ad5e748" />
+
+### Stap 3. Open Docker Desktop
+
+<img width="720" alt="Screenshot 2025-05-28 at 12 10 23" src="https://github.com/user-attachments/assets/26e57a25-16f5-446b-87fa-cda578626bc3" />
+
+### Stap 4. Test of Docker werkt via Terminal
+4.1 Open terminal en typ het commando: "docker --version"
+
+ 
+<img width="565" alt="Screenshot 2025-05-28 at 12 13 34" src="https://github.com/user-attachments/assets/b244d83e-991c-4417-97d0-a1ff8c7d86d3" />
+
+4.2 als alles goed verlopen is zou men volgende moeten krijgen in de Terminal:
+
+ 
+<img width="269" alt="Screenshot 2025-05-28 at 12 13 58" src="https://github.com/user-attachments/assets/f0d4cc33-b6a6-4a3e-9885-0064f0696f29" />
+
+### Klaar voor gebruik
+Je kan nu beginnen aan het bouwen van containers!
 
 
 ## 6. Basis Commando's
+
+### docker --version
+controleer of je docker correct hebt geinstalleerd of kijk of je up to date bent.
+
+<img width="565" alt="Screenshot 2025-05-28 at 12 13 34" src="https://github.com/user-attachments/assets/b244d83e-991c-4417-97d0-a1ff8c7d86d3" />
+
+
+### docker pull
+download een image van docker (de app store van docker)
+
+bv. docker pull ubuntu
+
+Haalt de officiele ubuntu image op.
+
+### docker run "docker file naam"
+start je container
+
+### docker ps
+
+docker ps -a
+toont alle containers die draaien
+
+### docker stop
+
+docker stop "dockerfile naam of ID"
+stopt de container
+
+### docker rm
+
+docker rm "container naam"
+verwijdert de container
+
+### docker images
+
+toont alle images
+
+### docker rmi
+
+docker rmi ubuntu
+verwijdert de ubuntu image
+
+### docker built
+
+docker built -t mijn app
+
+-t zorgt ervoor dat je het een naam kan geven (tag)
+
+
 
 
 ## 7. Dockerfile
@@ -82,7 +150,7 @@ uitleg:
 4. We installeren de packages.
 5. We starten de app.
 
-## 8. Kort besluit
+### 8. Kort besluit
 Een dockerfile legt eigenlijk vast hoe je container gebouwd moet worden, zodat je telkens eenzelfde omgeving hebt om je app in te runnen.
 
 
@@ -124,6 +192,6 @@ uitleg:
 5. Volumes: Hier bewaar je de data van MongoDB, zodat deze niet verloren gaat.
 
 
-## 10. Kort besluit
+### 10. Kort besluit
 Docker Compose is 1 bestand dat meerdere containers tegelijkertijd start. Het is handig voor projecten met een front-end, back-end, database. Het kan je heel wat tijd en fouten besparen en het is super populair voor development en testing.
 
