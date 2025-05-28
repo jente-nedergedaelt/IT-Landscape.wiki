@@ -59,7 +59,7 @@ docker compose up -d
 
 <img width="720" alt="Screenshot 2025-05-28 at 21 01 30" src="https://github.com/user-attachments/assets/eb0e2280-de67-45dc-bdb8-4bd878726bda" />
 
-## Bronnen waar ik hulp kan halen.
+## 5. Bronnen waar ik hulp kan halen.
 
 [https://hub.docker.com/_/drupal](https://hub.docker.com/_/drupal)
 
