@@ -1,15 +1,15 @@
 # Drupal
 Voor deze opdracht heb ik gekozen voor Drupal als CMS. Drupal is een krachtig en flexibel systeem dat veel gebruikt wordt door grote organisaties, overheden en universiteiten. (Vlaamse overheid, Universiteit Gent, Nasa, Tesla)
 
-## Waarom koos ik voor Drupal
-### 1. Drupal is open source en gratis
+## Waarom koos ik voor Drupal?
+ 1. Drupal is open source en gratis
  Ook is het 1 van de opties dat aanbevolen werd.
 
-### 2. Drupal is zeer vrij en uitbreidbaar door de hoeveelheid plug-ins dat je kan gebruiken
+ 2. Drupal is zeer vrij en uitbreidbaar door de hoeveelheid plug-ins dat je kan gebruiken
 
-### 3. Je hebt controle over hoe je website eruit ziet en functioneert.
+ 3. Je hebt controle over hoe je website eruit ziet en functioneert.
 
-### 4. Het is ideaal voor websites met veel inhoud of complexe website.
+ 4. Het is ideaal voor websites met veel inhoud of complexe website.
 Hierdoor is dit dus een perfect voor het cv dat ik ga maken.
 
 # Opstart instructies via Docker
