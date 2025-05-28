@@ -71,30 +71,30 @@ Zorg ervoor dat je bent ingelogd als Admin.
 ## Stap 2. Naar "content" -> "add content" -> "basic page"
 ### 2.1 Homepagina
 
-<img width="1421" alt="Screenshot 2025-05-28 at 21 01 30" src="https://github.com/user-attachments/assets/df46263d-93f5-41e9-8c92-ae82c1d5a53a" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 01 30" src="https://github.com/user-attachments/assets/df46263d-93f5-41e9-8c92-ae82c1d5a53a" />
 
 ### 2.2 Content pagina
 
-<img width="783" alt="Screenshot 2025-05-28 at 21 17 18" src="https://github.com/user-attachments/assets/aa17899e-278e-47d5-901c-5fd03d763382" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 17 18" src="https://github.com/user-attachments/assets/aa17899e-278e-47d5-901c-5fd03d763382" />
 
 
 ### 2.3 Add content page
 
-<img width="892" alt="Screenshot 2025-05-28 at 21 17 29" src="https://github.com/user-attachments/assets/232ebfa0-6577-46f7-92d4-b6aaf9130f02" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 17 29" src="https://github.com/user-attachments/assets/232ebfa0-6577-46f7-92d4-b6aaf9130f02" />
 
 ### 2.4 Create basic page
 
-<img width="1018" alt="Screenshot 2025-05-28 at 21 17 47" src="https://github.com/user-attachments/assets/3a807d5d-356a-42e2-9c1d-921fe1e72296" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 17 47" src="https://github.com/user-attachments/assets/3a807d5d-356a-42e2-9c1d-921fe1e72296" />
 
 
 ## 3. Invullen van de pagina
 
-<img width="1009" alt="Screenshot 2025-05-28 at 21 18 32" src="https://github.com/user-attachments/assets/dd7ccaeb-d251-4b68-8481-c6f96528e3e7" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 18 32" src="https://github.com/user-attachments/assets/dd7ccaeb-d251-4b68-8481-c6f96528e3e7" />
 
 
 ## 4. Eindresultaat
 
-<img width="1418" alt="Screenshot 2025-05-28 at 21 19 07" src="https://github.com/user-attachments/assets/ea256f6d-595f-4e5b-bb3a-ecba605a1918" />
+<img width="720" alt="Screenshot 2025-05-28 at 21 19 07" src="https://github.com/user-attachments/assets/ea256f6d-595f-4e5b-bb3a-ecba605a1918" />
 
 # Korte Samenvatting
 
