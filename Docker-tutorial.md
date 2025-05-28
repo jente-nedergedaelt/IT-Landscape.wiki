@@ -37,7 +37,26 @@ Docker wordt in de IT wereld vandaag de dag bijna overal gebruikt:
 ### 4.4 Fun fact
 Zelf grote bedrijven als: Google, Spotify en Netflix maken allemaal gebruik van Docker.
 
-## 5. Instalatie gids
+## 5. Instalatie gids Macbook M2
+### Stap 1. Ga naar de officiele Docker website
+
+surf naar: https://www.docker.com/products/docker-desktop/
+
+<img width="720" alt="Screenshot 2025-05-28 at 11 54 23" src="https://github.com/user-attachments/assets/7eced194-440b-40fa-ac5e-a7a4d13d620b" />
+
+Klik op de knop "Download for mac - Apple Silicon"
+
+
+### Stap 2. Voer de installer uit
+
+2.1 Dubbelklik op het bestand dat je net hebt gedownload. (Docker.dmg)
+
+<img width="316" alt="Screenshot 2025-05-28 at 11 59 15" src="https://github.com/user-attachments/assets/3543bb63-2713-497c-bca9-ce11c0a06ff3" />
+
+
+2.2 Sleep Docker in de Applicatie folder
+
+<img width="717" alt="Screenshot 2025-05-28 at 12 01 19" src="https://github.com/user-attachments/assets/6f4cb117-d725-45b9-bbe9-5d994ad5e748" />
 
 
 ## 6. Basis Commando's
