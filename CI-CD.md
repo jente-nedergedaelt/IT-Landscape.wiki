@@ -94,6 +94,8 @@ Verander een klein stukje tekst in de code van de app en doe erna een commit naa
 Kijk na of de action automatisch wordt gestart.
 Kijk na of er een nieuwe image is verschenen.
 
+<img width="720" alt="Screenshot 2025-05-30 at 01 25 14" src="https://github.com/user-attachments/assets/ab963dc8-904a-4bab-b89c-20a1eb96600f" />
+
 
 
 # Handige links
