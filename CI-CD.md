@@ -83,7 +83,6 @@ kijk na of de image op github te staan komt.
 
 [Link naar image](https://github.com/jente-nedergedaelt/getting-started-app/pkgs/container/voorbeeldapp)
 
-[andere link](ghcr.io/jente-nedergedaelt/voorbeeldapp:latest)
 
 <img width="720" alt="Screenshot 2025-05-30 at 01 08 54" src="https://github.com/user-attachments/assets/70f37f39-6bef-4922-999b-75f0624ca2ea" />
 
